@@ -1,0 +1,49 @@
+# Build files
+.gradle/
+.dart_tool/
+build/
+**/build/
+.idea/
+*.iml
+local.properties
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# APK and installation files
+*.apk
+*.aab
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.dpapi
+*.enc
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+key.properties
+secrets.properties
+secrets.json
+credentials.json
+google-services.json
+*token*.txt
+*secret*.txt
+*Writer-Transfer*
+*Writer-Recovery*
+
+# Local cloud files
+.wrangler/
+node_modules/
+.dev.vars
+.dev.vars.*
+
+# Logs and telemetry
+*.log
+*.csv
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
